@@ -1,1 +1,1 @@
-var s = 'string'; s = s.toLocaleUpperCase();
+var s = 'string'; s = s = s.toLocaleUpperCase();
